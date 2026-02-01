@@ -1,0 +1,20 @@
+---
+title: 'Getting Started'
+description: 'TSX Patterns adoption guide'
+---
+
+## Philosophy
+
+1. **Copy/paste first**: ship examples with minimal dependencies so you can drop them into any stack.
+2. **Type safety everywhere**: every component assumes Strict Mode plus generics for flexible composition.
+3. **Separation of concerns**: split Preview vs. Code, UI vs. pattern logic, pattern vs. content for reuse.
+
+## How to Begin
+
+- `components/ui`: store buttons, inputs, and foundational UI elements here.
+- `components/patterns/<name>`: colocate each Preview/Code pair and register metadata in `lib/patterns.ts`.
+- `content/patterns/<slug>.mdx`: document the rationale for every pattern and include `patternSlug` in the frontmatter.
+
+## Loading Pattern Docs
+
+Use the helpers in `lib/mdx.ts` to load remote MDX. Parse in a React Server Component when possible and stream props down to the client preview to keep bundles lean.

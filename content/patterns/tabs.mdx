@@ -1,0 +1,13 @@
+---
+title: 'Tabbed content switcher'
+description: 'The canonical Preview/Code toggle pattern'
+patternSlug: 'tabbed-content'
+---
+
+This pattern keeps the panel switcher and the code viewer in one flow so documentation and examples stay perfectly aligned.
+
+### Implementation tips
+
+- Use `components/ui/PreviewCodeTabs` to render the Preview/Code toggle without rebuilding the chrome.
+- Store each pattern's Preview and Code files inside `components/patterns/<name>` and import them through `lib/patterns.ts`.
+- Pair `framer-motion`'s `AnimatePresence` with `motion.span` to achieve smooth transitions without sacrificing focus states.
